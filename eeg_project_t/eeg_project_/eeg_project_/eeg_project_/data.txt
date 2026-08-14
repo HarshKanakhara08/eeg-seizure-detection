@@ -1,0 +1,8 @@
+Bonn EEG Dataset:
+Link: https://www.ukbonn.de/en/epileptology/workgroups/lehnertz-workgroup-neurophysics/downloads/
+Link: https://www.upf.edu/web/ntsa/downloads/-/asset_publisher/xvT6E4pczrBw/content/2001-indications-of-nonlinear-deterministic-and-finite-dimensional-structures-in-time-series-of-brain-electrical-activity-dependence-on-recording-regi
+Link: https://www.kaggle.com/datasets/amnaxt/bonn-eeg-dataset
+
+
+CHB-MIT Scalp EEG Database:
+Link: https://physionet.org/content/chbmit/1.0.0/

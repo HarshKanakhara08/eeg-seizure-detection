@@ -1,0 +1,36 @@
+{
+  "mode": "inference",
+  "model_type": "cnn_lstm_attention",
+  "model_path": "models/eeg_seizure_model_cnn_lstm(no-rf)_FF.keras",
+
+  "feature_pipeline": true,
+
+  "data": {
+    "dataset_path": "data/bonn_eeg/",
+    "train_split": 0.7,
+    "random_seed": 42
+  },
+
+  "preprocessing": {
+    "sampling_rate": 173.61,
+    "bandpass_low": 0.5,
+    "bandpass_high": 40,
+    "segment_length": 4097
+  },
+
+  "training": {
+    "learning_rate": 0.001,
+    "epochs": 100,
+    "batch_size": 32,
+    "optimizer": "adam"
+  },
+
+  "output": {
+    "save_model": true,
+    "save_path": "models/",
+    "plot_accuracy": true,
+    "plot_loss": true,
+    "save_confusion_matrix": true,
+    "save_roc_curve": true
+  }
+}
