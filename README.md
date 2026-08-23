@@ -1,7 +1,6 @@
 EEG SEIZURE DETECTION PROJECT
 CNN–BiLSTM–Attention vs Feature-Engineered Approaches
 
-Author: Harsh Kanakhara
 
 ---
 
